@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9-Dot Puzzle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Hello, <span id="playerName"></span>!</h1>
+    <p>Connect all 9 dots using ≤4 lines. Try to finish fast!</p>
+    <p>Time: <span id="timer">0</span> seconds</p>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <p id="message"></p>
+    
+    <h2>Leaderboard</h2>
+    <ul id="leaderboard"></ul>
+    
+    <button onclick="window.location.href='index.html'">Back</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
